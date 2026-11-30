@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: True Market Price
+## Notes: Applies AHDB median prices to Auctionator selling prices.
+## Version: 1.0.2
+## Dependencies: Auctionator, AuctionDB
+## IconTexture: Interface\AddOns\TrueMarketPrice\Icon
+MarketPricing.lua
