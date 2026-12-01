@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="TrueMarketPrice.png" width="300" alt="True Market Price">
+</p>
+
 # True Market Price
 
 **Version 1.0.2 | World of Warcraft Forever**
