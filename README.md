@@ -38,7 +38,7 @@ True Market Price is an Auction House addon designed to provide more representat
 
 ## Related Project
 
-Forever Farm Tracker
+[Forever Farm Tracker – Download on Wago](https://wago.io/QlmKf5-F_)
 
 A companion ForeverAura for tracking mining and herbalism materials and their estimated market value.
 
